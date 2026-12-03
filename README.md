@@ -1,5 +1,3 @@
-![Aryasatya2356](hu.png)
-
 # 💫 About Me:
 I'am a student at Banyuwangi State Polytechnic<br><br>“There is nothing impossible to him who will try.”<br>― Alexander the Great
 
