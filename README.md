@@ -4,7 +4,7 @@
 <img src="./header.svg" alt="header" width="100%"/>
 
 <a href="https://github.com/Aryasatya2356">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=640&lines=Hi+there%2C+I'm+Arya+%F0%9F%91%8B;Student+%40+Politeknik+Negeri+Banyuwangi;Building+apps+with+Flutter+%26+Dart;Designing+interfaces+in+Figma;Turning+ideas+into+clean+code+%E2%9A%A1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=640&lines=Hi+there%2C+I'm+Aryasatya+%F0%9F%91%8B;Student+%40+Politeknik+Negeri+Banyuwangi;Building+apps+with+Flutter+%26+Dart;Designing+interfaces+in+Figma;Turning+ideas+into+clean+code+%E2%9A%A1" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -21,7 +21,7 @@
 
 ```js
 const arya = {
-  name: "AryaSatya Maheswara",
+  name: "Aryasatya Maheswara",
   campus: "Politeknik Negeri Banyuwangi",
   role: "Student & Developer",
   focus: ["Mobile Dev (Flutter)", "Web Dev", "UI/UX"],
