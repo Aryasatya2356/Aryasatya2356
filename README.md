@@ -1,7 +1,7 @@
 <!-- HEADER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Arya%20Satya&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Student%20%E2%80%A2%20Mobile%20%26%20Web%20Developer%20%E2%80%A2%20UI%20Enthusiast&descSize=18&descAlignY=58" alt="header" width="100%"/>
+<img src="./header.svg" alt="header" width="100%"/>
 
 <a href="https://github.com/Aryasatya2356">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=640&lines=Hi+there%2C+I'm+Arya+%F0%9F%91%8B;Student+%40+Politeknik+Negeri+Banyuwangi;Building+apps+with+Flutter+%26+Dart;Designing+interfaces+in+Figma;Turning+ideas+into+clean+code+%E2%9A%A1" alt="Typing SVG" />
@@ -63,20 +63,12 @@ const arya = {
 
 <div align="center">
 
-<!-- Ganti REPO_NAME_1 dst dengan nama repo asli lu -->
 <a href="https://github.com/Aryasatya2356/Project_PLC">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Aryasatya2356&repo=REPO_NAME_1&theme=tokyonight&hide_border=true" />
+  <img src="https://opengraph.githubassets.com/1/Aryasatya2356/Project_PLC" width="48%" alt="Project_PLC"/>
 </a>
 <a href="https://github.com/Aryasatya2356/Smart-Waste-Classification">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Aryasatya2356&repo=REPO_NAME_2&theme=tokyonight&hide_border=true" />
+  <img src="https://opengraph.githubassets.com/1/Aryasatya2356/Smart-Waste-Classification" width="48%" alt="Smart-Waste-Classification"/>
 </a>
-
-<!-- <a href="https://github.com/Aryasatya2356/REPO_NAME_3">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Aryasatya2356&repo=REPO_NAME_3&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/Aryasatya2356/REPO_NAME_4">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Aryasatya2356&repo=REPO_NAME_4&theme=tokyonight&hide_border=true" />
-</a> -->
 
 </div>
 
@@ -86,8 +78,11 @@ const arya = {
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Aryasatya2356&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aryasatya2356&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<img src="https://img.shields.io/github/followers/Aryasatya2356?style=for-the-badge&logo=github&color=1f6feb" />
+<img src="https://img.shields.io/github/stars/Aryasatya2356?style=for-the-badge&logo=starship&color=f59e0b" />
+<img src="https://img.shields.io/github/created-at/Aryasatya2356?style=for-the-badge&label=Joined&color=8b5cf6" />
+
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=Aryasatya2356&theme=tokyonight&hide_border=true" />
 
@@ -139,5 +134,5 @@ const arya = {
 <br/>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
+<img src="./footer.svg" alt="footer" width="100%"/>
 </div>
