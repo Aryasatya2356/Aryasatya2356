@@ -89,11 +89,11 @@ const arya = {
 </div>
 
 <details>
-<summary><b>📈 Activity Graph</b></summary>
+<summary><b>📈 Contribution Chart</b></summary>
 <br/>
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Aryasatya2356&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" width="100%"/>
+<img src="https://ghchart.rshah.org/00d9ff/Aryasatya2356" width="90%" alt="Contribution chart"/>
 </div>
 
 </details>
