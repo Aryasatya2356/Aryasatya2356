@@ -21,7 +21,7 @@
 
 ```js
 const arya = {
-  name: "Arya Satya",
+  name: "AryaSatya Maheswara",
   campus: "Politeknik Negeri Banyuwangi",
   role: "Student & Developer",
   focus: ["Mobile Dev (Flutter)", "Web Dev", "UI/UX"],
